@@ -1,0 +1,7 @@
+# Konnect server settings, read from the directory Konnect is started in.
+# eager_toolsets: load every toolset at startup, so clients that cache the
+# first tool list (this chat app) can see the schematic/PCB tools.
+eager_toolsets = true
+
+# KiCad IPC endpoint (from KiCad's "Listening on" line). Needed for the PCB stage.
+ipc_address = 'ipc://C:\Users\DELLOP~1\AppData\Local\Temp\kicad\api.sock'
