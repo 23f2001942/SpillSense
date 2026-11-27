@@ -1,0 +1,9 @@
+# Old V2 attempt (work stopped)
+Version 2/
+
+# KiCad temporary and backup files
+*.lck
+*-backups/
+.history/
+fp-info-cache
+*.kicad_prl
